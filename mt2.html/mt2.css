@@ -1,0 +1,151 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.container {
+    width: 90%;
+    margin: 30px auto;
+    padding: 15px;
+    background-color: white;
+    border: 2px solid #243b55;
+    border-radius: 12px;
+}
+
+header {
+    background-color: #142b49;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+header h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 13px;
+}
+
+nav {
+    background-color: #142b49;
+    padding: 12px;
+    margin-top: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 25px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.product-image {
+    flex: 1;
+    text-align: center;
+}
+
+.product-image img {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.product-details {
+    flex: 1;
+}
+
+.product-details h2 {
+    color: #172b4d;
+    margin-bottom: 10px;
+}
+
+.product-details p {
+    margin-bottom: 20px;
+    color: gray;
+}
+
+.product-details h3 {
+    margin-bottom: 8px;
+}
+
+ul {
+    padding-left: 20px;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.price {
+    color: brown;
+    font-size: 22px;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+button {
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.buy {
+    background-color: #0875d1;
+}
+
+.cart {
+    background-color: #e68a24;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+
+    .product {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .actions {
+        justify-content: center;
+    }
+
+    nav a {
+        margin-right: 8px;
+    }
+}
