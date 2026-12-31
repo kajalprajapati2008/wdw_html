@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #282c3f;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+
+.navbar {
+    width: 100%;
+    min-height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px 25px;
+    background-color: white;
+    box-shadow: 0 2px 8px #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 50px;
+    font-weight: bold;
+    font-style: italic;
+    color: #ff3f6c;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #282c3f;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav sup {
+    color: #ff3f6c;
+    font-size: 10px;
+}
+
+.search {
+    width: 30%;
+    height: 45px;
+    background-color: #f5f5f6;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 12px;
+}
+
+.search span {
+    font-size: 24px;
+}
+
+.search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+}
+
+.icons {
+    display: flex;
+    gap: 20px;
+    text-align: center;
+}
+
+.icons span {
+    font-size: 25px;
+}
+
+.icons p {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* Main Banner */
+
+.main-banner {
+    display: flex;
+    width: 100%;
+    height: 470px;
+    margin-top: 19px;
+}
+
+.banner-image {
+    width: 72.2%;
+    height: 100%;
+}
+
+.banner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-text {
+    width: 27.8%;
+    padding: 95px 30px;
+}
+
+.banner-text h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: normal;
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+.banner-text h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 35px;
+}
+
+.banner-text hr {
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+.banner-text p {
+    color: #999;
+    font-size: 18px;
+    margin-top: 25px;
+}
+
+
+/* Slider Dots */
+
+.dots {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 18px 0 25px;
+}
+
+.dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #ddd;
+}
+
+.dots .active {
+    background-color: #777;
+}
+
+
+/* Cashback Banner */
+
+.cashback {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.cashback img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Shop By Category */
+
+.category-section {
+    width: 100%;
+    padding: 55px 3%;
+}
+
+.category-section h1 {
+    font-size: 35px;
+    letter-spacing: 5px;
+    color: #3e4152;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 25px;
+}
+
+.category-container a {
+    display: block;
+    text-decoration: none;
+    transition: transform 0.3s;
+}
+
+.category-container a:hover {
+    transform: scale(1.04);
+}
+
+.category-container img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #f5f5f6;
+    padding: 45px 30px;
+    margin-top: 30px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.footer-container h3 {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.footer-container p {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #ddd;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 13px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .search {
+        width: 90%;
+    }
+
+    .main-banner {
+        height: 350px;
+    }
+
+    .banner-text {
+        padding: 60px 15px;
+    }
+
+    .banner-text h1 {
+        font-size: 35px;
+    }
+
+    .banner-text h2 {
+        font-size: 20px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+@media (max-width: 550px) {
+
+    .main-banner {
+        height: 230px;
+    }
+
+    .banner-image {
+        width: 60%;
+    }
+
+    .banner-text {
+        width: 40%;
+        padding: 30px 10px;
+    }
+
+    .banner-text h1 {
+        font-size: 22px;
+    }
+
+    .banner-text h2 {
+        font-size: 15px;
+    }
+
+    .banner-text p {
+        font-size: 12px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-section h1 {
+        font-size: 23px;
+        letter-spacing: 2px;
+        margin-bottom: 35px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+}
